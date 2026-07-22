@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    color: #001233;
+    background-color: #F8FAFC;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Accredian Custom Brand Colors Configuration */
+@theme {
+  --color-brand-primary: #0466c8;
+  --color-brand-secondary: #0353a4;
+  --color-brand-accent: #023e7d;
+  --color-brand-dark: #001233;
+  --color-brand-gray: #33415c;
+  --color-brand-lightGray: #5c677d;
+  --color-brand-bg: #F8FAFC;
+  --color-brand-tint: #F4F8FD;
+  
+  --shadow-modern: 0 20px 80px -15px rgba(4, 102, 200, 0.08);
+  --shadow-modern-lg: 0 30px 100px -20px rgba(4, 102, 200, 0.14);
+}
+
+/* Custom Glassmorphism & Shadow Effects */
+.glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 20px 80px -15px rgba(4, 102, 200, 0.08);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 100px -20px rgba(4, 102, 200, 0.16);
+  border-color: rgba(4, 102, 200, 0.3);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* Subtle Animated Background Glowing Blobs */
+.bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0466c8;
+}
+
+/* Keyframe Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Hide scrollbar for clean horizontal tab sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

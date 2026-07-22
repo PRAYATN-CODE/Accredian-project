@@ -1,0 +1,38 @@
+export const TRACK_RECORD_STATS = [
+  {
+    id: 1,
+    numericValue: 25000,
+    suffix: '+',
+    label: 'Alumni Network',
+    subtext: 'Across 30+ countries worldwide',
+    iconName: 'Users',
+    accentColor: '#0466c8',
+  },
+  {
+    id: 2,
+    numericValue: 450,
+    suffix: '+',
+    label: 'Hiring Partners',
+    subtext: 'Global Fortune 500 companies & startups',
+    iconName: 'Building2',
+    accentColor: '#0353a4',
+  },
+  {
+    id: 3,
+    numericValue: 120,
+    suffix: '%',
+    label: 'Average Salary Hike',
+    subtext: 'Maximum hike recorded up to 300%',
+    iconName: 'TrendingUp',
+    accentColor: '#10B981',
+  },
+  {
+    id: 4,
+    numericValue: 4.9,
+    suffix: '/5',
+    label: 'Alumni Rating',
+    subtext: 'Based on 5,000+ verified reviews',
+    iconName: 'Star',
+    accentColor: '#F59E0B',
+  },
+];
